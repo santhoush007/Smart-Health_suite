@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css');
+
+:root {
+  --bg: #111827;
+  --muted: #9ca3af;
+}
+
+html, body, #root { height: 100%; }
+body { background: var(--bg); color: #fff; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+
+/* small utility tweaks */
+.status-indicator { min-height: 48px; }
+
+.canvas-card { height: 100%; }
+
+/* scrollbar for list */
+.past-workouts::-webkit-scrollbar { width: 8px; }
+.past-workouts::-webkit-scrollbar-thumb { background: #374151; border-radius: 8px; }
